@@ -1,0 +1,9 @@
+[Unit]
+Description=Restore portfwd iptables rules
+DefaultDependencies=no
+Before=network-pre.target
+Wants=network-pre.target
+
+[Service]
+Type=oneshot
+ExecStart=/sbin/iptables-restore /etc/portfwd/rules.v4

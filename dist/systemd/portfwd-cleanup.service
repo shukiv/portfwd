@@ -1,0 +1,6 @@
+[Unit]
+Description=portfwd cleanup expired forwards
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/portfwd cleanup --quiet
